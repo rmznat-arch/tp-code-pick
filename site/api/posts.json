@@ -8,11 +8,11 @@
       "height": 932
     }
   },
-  "fetchedAt": "2026-12-18T05:15:57.900343Z",
+  "fetchedAt": "2026-12-19T02:15:50.064359Z",
   "fetchedAtTimezone": "UTC",
-  "runStartedAt": "2026-12-18T05:15:43.974200Z",
-  "fetchedAtBangkok": "2026-12-18T12:15:57+07:00",
-  "runStatus": "partial",
+  "runStartedAt": "2026-12-19T02:15:43.079591Z",
+  "fetchedAtBangkok": "2026-12-19T09:15:50+07:00",
+  "runStatus": "success",
   "posts": [
     {
       "type": "pinned",
@@ -33,9 +33,17 @@
       "expanded": true,
       "status": "complete",
       "warnings": []
+    },
+    {
+      "type": "latest",
+      "text": "🔥 𝐓𝐡𝐞 𝐇𝐞𝐫𝐨𝐢𝐜 𝐒𝐩𝐢𝐫𝐢𝐭 𝐓𝐫𝐢𝐚𝐥 𝐢𝐬 𝐧𝐨𝐰 𝐥𝐢𝐯𝐞 𝐰𝐢𝐭𝐡 𝐥𝐢𝐦𝐢𝐭𝐞𝐝-𝐭𝐢𝐦𝐞\n𝐫𝐞𝐰𝐚𝐫𝐝𝐬!\n⚔️ During the Heroic Spirit Trial, limited-time event\npacks are available on the Gold Block website.\nStock up on Universal Heroic Spirit Shards to quickly\nupgrade any active Heroic Spirit for your Heroes!\nYou can also collect Blue Flame Coins and exchange\nthem for a variety of in-game items.\n\n🐱 𝐍𝐞𝐰 𝐕𝐢𝐥𝐥𝐚𝐠𝐞𝐫: 𝐂𝐚𝐩𝐭𝐚𝐢𝐧 𝐒𝐜𝐚𝐫𝐞𝐝𝐲 𝐂𝐚𝐭 𝐡𝐚𝐬 𝐚𝐫𝐫𝐢𝐯𝐞𝐝!\nShe may not be the bravest, but she is surprisingly\npowerful! This seemingly timid cat has unique skills\nand talents in the Arena.\nJoin the Top-up & Check-in Event on the Official Gold\nBlocks Website to bring this adorable new companion\nhome!\n\n🎁 𝐃𝐢𝐧𝐠-𝐝𝐨𝐧𝐠! 𝐘𝐨𝐮𝐫 𝐛𝐨𝐧𝐮𝐬 𝐠𝐢𝐟𝐭 𝐜𝐨𝐝𝐞 𝐡𝐚𝐬 𝐚𝐫𝐫𝐢𝐯𝐞𝐝:\nGB6091D85702\n\n𝐕𝐚𝐥𝐢𝐝𝐢𝐭𝐲 𝐏𝐞𝐫𝐢𝐨𝐝: Now - 21/12/2026\nVisit the Gold Block website now to unlock\nlimited-time rewards and help your Heroes conquer a\nnew chapter!\n=================\nWelcome to the Top Heroes Discord community\n\nEnjoy an additional 5% bonus on your recharge via\nthe Official Gold Blocks Website",
+      "visible_text": "🔥 𝐓𝐡𝐞 𝐇𝐞𝐫𝐨𝐢𝐜 𝐒𝐩𝐢𝐫𝐢𝐭 𝐓𝐫𝐢𝐚𝐥 𝐢𝐬 𝐧𝐨𝐰 𝐥𝐢𝐯𝐞 𝐰𝐢𝐭𝐡 𝐥𝐢𝐦𝐢𝐭𝐞𝐝-𝐭𝐢𝐦𝐞\n𝐫𝐞𝐰𝐚𝐫𝐝𝐬!\n⚔️ During the Heroic Spirit Trial, limited-t... See more",
+      "published_label": null,
+      "post_url": null,
+      "expanded": true,
+      "status": "complete",
+      "warnings": []
     }
   ],
-  "warnings": [
-    "fewer_than_two_latest_posts_found"
-  ]
+  "warnings": []
 }
