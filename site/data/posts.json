@@ -8,11 +8,11 @@
       "height": 932
     }
   },
-  "fetchedAt": "2026-12-22T05:00:56.805853Z",
+  "fetchedAt": "2026-12-22T17:01:20.934614Z",
   "fetchedAtTimezone": "UTC",
-  "runStartedAt": "2026-12-22T05:00:45.538596Z",
-  "fetchedAtBangkok": "2026-12-22T12:00:56+07:00",
-  "runStatus": "success",
+  "runStartedAt": "2026-12-22T17:01:06.371984Z",
+  "fetchedAtBangkok": "2026-12-23T00:01:20+07:00",
+  "runStatus": "partial",
   "posts": [
     {
       "type": "pinned",
@@ -33,17 +33,9 @@
       "expanded": true,
       "status": "complete",
       "warnings": []
-    },
-    {
-      "type": "latest",
-      "text": "⚡ 𝐓𝐨𝐝𝐚𝐲 𝐢𝐬 𝐒𝐭𝐨𝐫𝐦 𝐌𝐚𝐢𝐝𝐞𝐧’𝐬 𝐛𝐢𝐫𝐭𝐡𝐝𝐚𝐲! 🎉\n\nWith her wings spread wide, thunder rolls across the\nsky!\nThe horde’s hero, Storm Maiden, is smiling and\ninviting everyone to come cut the cake.\n\nLords, gather around and shout “Happy Birthday”\nlouder than thunder! 🎊\nWe also wish a happy birthday to all Lords born in\nDecember! 🎂🥳\nMay you ride the wind toward wherever you wish to\ngo, may every adventure be shared with friends by\nyour side, and may every victory be met with cheers!\n✨🏆\n\n=================\nWelcome to the Top Heroes Discord community\n\nEnjoy an additional 5% bonus on your recharge via\nthe Official Gold Blocks Website",
-      "visible_text": "⚡ 𝐓𝐨𝐝𝐚𝐲 𝐢𝐬 𝐒𝐭𝐨𝐫𝐦 𝐌𝐚𝐢𝐝𝐞𝐧’𝐬 𝐛𝐢𝐫𝐭𝐡𝐝𝐚𝐲! 🎉\n\nWith her wings spread wide, thunder rolls ... See more",
-      "published_label": null,
-      "post_url": null,
-      "expanded": true,
-      "status": "complete",
-      "warnings": []
     }
   ],
-  "warnings": []
+  "warnings": [
+    "fewer_than_two_latest_posts_found"
+  ]
 }
